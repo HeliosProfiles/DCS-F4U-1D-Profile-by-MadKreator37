@@ -4349,7 +4349,7 @@
               <DefaultPosition>Two</DefaultPosition>
               <Children />
             </Control>
-            <Control TypeIdentifier="Helios.Panel" Name="Oxy_Hook Panel button" SnapTarget="True" Locked="True">
+            <Control TypeIdentifier="Helios.Panel" Name="Oxy_Hook Panel button" SnapTarget="True" Locked="False">
               <Location>15,669</Location>
               <Size>495,378</Size>
               <Hidden>True</Hidden>
@@ -4372,7 +4372,7 @@
                 <AllowInteractionLegacy>False</AllowInteractionLegacy>
               </Interaction>
               <Children>
-                <Control TypeIdentifier="Helios.Base.Image" Name="Image" SnapTarget="False" Locked="False">
+                <Control TypeIdentifier="Helios.Base.Image" Name="background" SnapTarget="False" Locked="False">
                   <Image>MadKreator37\F4U-1D\Bezels_And_Faces\R3_Panel.png</Image>
                   <Alignment>Stretched</Alignment>
                   <CornerRadius>0</CornerRadius>
@@ -4381,7 +4381,20 @@
                   <Hidden>False</Hidden>
                   <Children />
                 </Control>
-                <Control TypeIdentifier="Helios.Base.ThreeWayToggleSwitch" Name="Three Way Toggle Switch" SnapTarget="True" Locked="False">
+                <Control TypeIdentifier="Helios.Base.ImageTranslucent" Name="Translucent Image" SnapTarget="False" Locked="False">
+                  <Image>MadKreator37\F4U-1D\Black_Square.png</Image>
+                  <Alignment>Stretched</Alignment>
+                  <CornerRadius>0</CornerRadius>
+                  <DefaultOpacity>0.343379893800347</DefaultOpacity>
+                  <Interaction>
+                    <AllowInteraction>False</AllowInteraction>
+                  </Interaction>
+                  <Location>11,8</Location>
+                  <Size>176,358</Size>
+                  <Hidden>False</Hidden>
+                  <Children />
+                </Control>
+                <Control TypeIdentifier="Helios.Base.ThreeWayToggleSwitch" Name="hook lever" SnapTarget="True" Locked="False">
                   <Location>218,23</Location>
                   <Size>165,331</Size>
                   <Hidden>False</Hidden>
@@ -4392,6 +4405,167 @@
                   <PositionTwoImage>MadKreator37\F4U-1D\Buttons_Switches_Knobs\Arrestor_Hook_Park.png</PositionTwoImage>
                   <PositionThreeImage>MadKreator37\F4U-1D\Buttons_Switches_Knobs\Arrestor_Hook_Up.png</PositionThreeImage>
                   <DefaultPosition>Two</DefaultPosition>
+                  <Children />
+                </Control>
+                <Control TypeIdentifier="Helios.Base.CustomGauge" Name="Pressure gauge" SnapTarget="True" Locked="False">
+                  <Location>61,135</Location>
+                  <Size>122,122</Size>
+                  <Hidden>False</Hidden>
+                  <BGPlateImage>MadKreator37\F4U-1D\Bezels_And_Faces\Oxygen_Pressure.png</BGPlateImage>
+                  <KnobImage>MadKreator37\F4U-1D\Needles_Tapes_Pointers\Altimeter_100_Accelerometer.png</KnobImage>
+                  <Needle_Scale>0.530601092896175</Needle_Scale>
+                  <Needle_PosX>0.46189090857612</Needle_PosX>
+                  <Needle_PosY>0.12998810838359</Needle_PosY>
+                  <Needle_PivotX>0.497004445199468</Needle_PivotX>
+                  <Needle_PivotY>0.494818652849741</Needle_PivotY>
+                  <InitialValue>0</InitialValue>
+                  <StepValue>0.1</StepValue>
+                  <MaxValue>2000</MaxValue>
+                  <MinValue>0</MinValue>
+                  <InitialRotation>268.72131147541</InitialRotation>
+                  <RotationTravel>181.377049180328</RotationTravel>
+                  <Children />
+                </Control>
+                <Control TypeIdentifier="Helios.Base.Image" Name="pressure bezel" SnapTarget="False" Locked="False">
+                  <Image>MadKreator37\F4U-1D\Bezels_And_Faces\Oxygen_Pressure_Bezel.png</Image>
+                  <Alignment>Stretched</Alignment>
+                  <CornerRadius>0</CornerRadius>
+                  <Location>56,134</Location>
+                  <Size>130,130</Size>
+                  <Hidden>False</Hidden>
+                  <Children />
+                </Control>
+                <Control TypeIdentifier="Helios.Base.Image" Name="flow back" SnapTarget="False" Locked="False">
+                  <Image>MadKreator37\F4U-1D\Needles_Tapes_Pointers\ADI_Backing.png</Image>
+                  <Alignment>Stretched</Alignment>
+                  <CornerRadius>0</CornerRadius>
+                  <Location>81,27</Location>
+                  <Size>72,72</Size>
+                  <Hidden>False</Hidden>
+                  <Children />
+                </Control>
+                <Control TypeIdentifier="Helios.Base.CustomTape" Name="flowgauge top" SnapTarget="True" Locked="False">
+                  <Location>65,21</Location>
+                  <Size>109,67</Size>
+                  <Hidden>False</Hidden>
+                  <TapeImage>MadKreator37\F4U-1D\Needles_Tapes_Pointers\Horizon_Bank.png</TapeImage>
+                  <OffFlagImage />
+                  <ForegroundImage />
+                  <BackgroundImage />
+                  <Tape_PosX>0</Tape_PosX>
+                  <Tape_PosY>0</Tape_PosY>
+                  <Tape_Width>150</Tape_Width>
+                  <Tape_Height>50</Tape_Height>
+                  <Tape_CenterX>100</Tape_CenterX>
+                  <Tape_CenterY>100</Tape_CenterY>
+                  <OffFlag_PosX>30</OffFlag_PosX>
+                  <OffFlag_PosY>30</OffFlag_PosY>
+                  <OffFlag_Width>50</OffFlag_Width>
+                  <OffFlag_Height>50</OffFlag_Height>
+                  <OffFlag_IsHidden>False</OffFlag_IsHidden>
+                  <MinHorizontal>0</MinHorizontal>
+                  <HorizontalTravel>0</HorizontalTravel>
+                  <MinVertical>60</MinVertical>
+                  <VerticalTravel>86</VerticalTravel>
+                  <MinRotation>0</MinRotation>
+                  <RotationTravel>0</RotationTravel>
+                  <InitialHorizontal>21</InitialHorizontal>
+                  <InitialVertical>60</InitialVertical>
+                  <InitialRotation>0</InitialRotation>
+                  <MinInputHorizontal>0</MinInputHorizontal>
+                  <MaxInputHorizontal>1</MaxInputHorizontal>
+                  <MinInputVertical>0</MinInputVertical>
+                  <MaxInputVertical>1</MaxInputVertical>
+                  <MinInputRotation>0</MinInputRotation>
+                  <MaxInputRotation>1</MaxInputRotation>
+                  <Children />
+                </Control>
+                <Control TypeIdentifier="Helios.Base.CustomTape" Name="flowgauge bottom" SnapTarget="True" Locked="False">
+                  <Location>65,20</Location>
+                  <Size>109,67</Size>
+                  <Hidden>False</Hidden>
+                  <TapeImage>MadKreator37\F4U-1D\Needles_Tapes_Pointers\Horizon_Bank.png</TapeImage>
+                  <OffFlagImage />
+                  <ForegroundImage />
+                  <BackgroundImage />
+                  <Tape_PosX>0</Tape_PosX>
+                  <Tape_PosY>0</Tape_PosY>
+                  <Tape_Width>150</Tape_Width>
+                  <Tape_Height>50</Tape_Height>
+                  <Tape_CenterX>100</Tape_CenterX>
+                  <Tape_CenterY>100</Tape_CenterY>
+                  <OffFlag_PosX>30</OffFlag_PosX>
+                  <OffFlag_PosY>30</OffFlag_PosY>
+                  <OffFlag_Width>50</OffFlag_Width>
+                  <OffFlag_Height>50</OffFlag_Height>
+                  <OffFlag_IsHidden>False</OffFlag_IsHidden>
+                  <MinHorizontal>0</MinHorizontal>
+                  <HorizontalTravel>0</HorizontalTravel>
+                  <MinVertical>164</MinVertical>
+                  <VerticalTravel>139</VerticalTravel>
+                  <MinRotation>0</MinRotation>
+                  <RotationTravel>0</RotationTravel>
+                  <InitialHorizontal>21</InitialHorizontal>
+                  <InitialVertical>164</InitialVertical>
+                  <InitialRotation>0</InitialRotation>
+                  <MinInputHorizontal>0</MinInputHorizontal>
+                  <MaxInputHorizontal>1</MaxInputHorizontal>
+                  <MinInputVertical>0</MinInputVertical>
+                  <MaxInputVertical>1</MaxInputVertical>
+                  <MinInputRotation>0</MinInputRotation>
+                  <MaxInputRotation>1</MaxInputRotation>
+                  <Children />
+                </Control>
+                <Control TypeIdentifier="Helios.Base.Image" Name="flow face" SnapTarget="False" Locked="False">
+                  <Image>MadKreator37\F4U-1D\Bezels_And_Faces\Oxygen_Flow.png</Image>
+                  <Alignment>Stretched</Alignment>
+                  <CornerRadius>0</CornerRadius>
+                  <Location>66,13</Location>
+                  <Size>102,102</Size>
+                  <Hidden>False</Hidden>
+                  <Children />
+                </Control>
+                <Control TypeIdentifier="Helios.Base.Image" Name="flow bezel" SnapTarget="False" Locked="False">
+                  <Image>MadKreator37\F4U-1D\Bezels_And_Faces\Oxygen_Flow_Bezel.png</Image>
+                  <Alignment>Stretched</Alignment>
+                  <CornerRadius>0</CornerRadius>
+                  <Location>58,8</Location>
+                  <Size>120,115</Size>
+                  <Hidden>False</Hidden>
+                  <Children />
+                </Control>
+                <Control TypeIdentifier="Helios.Base.Potentiometer" Name="Potentiometer" SnapTarget="True" Locked="False">
+                  <Location>78,255</Location>
+                  <Size>113,113</Size>
+                  <Hidden>False</Hidden>
+                  <KnobImage>MadKreator37\F4U-1D\Buttons_Switches_Knobs\Oxy_On_Off.png</KnobImage>
+                  <InitialValue>0</InitialValue>
+                  <StepValue>0.03</StepValue>
+                  <MaxValue>0</MaxValue>
+                  <MinValue>1</MinValue>
+                  <InitialRotation>0</InitialRotation>
+                  <RotationTravel>360</RotationTravel>
+                  <ClickType>
+                    <Type>ReverseSwipe</Type>
+                    <Sensitivity>1</Sensitivity>
+                  </ClickType>
+                  <Children />
+                </Control>
+                <Control TypeIdentifier="Helios.Base.Potentiometer" Name="Potentiometer 1" SnapTarget="True" Locked="False">
+                  <Location>135,109</Location>
+                  <Size>39,39</Size>
+                  <Hidden>False</Hidden>
+                  <KnobImage>MadKreator37\F4U-1D\Buttons_Switches_Knobs\Oxy_Flow.png</KnobImage>
+                  <InitialValue>0</InitialValue>
+                  <StepValue>0.03</StepValue>
+                  <MaxValue>0</MaxValue>
+                  <MinValue>1</MinValue>
+                  <InitialRotation>0</InitialRotation>
+                  <RotationTravel>360</RotationTravel>
+                  <ClickType>
+                    <Type>ReverseSwipe</Type>
+                    <Sensitivity>1</Sensitivity>
+                  </ClickType>
                   <Children />
                 </Control>
               </Children>
@@ -8073,7 +8247,7 @@ else return(false) end</LuaScript>
     </Binding>
     <Binding BypassCascadingTriggers="True">
       <Trigger Source="Interface;;Helios.DCSInterfaceFile;DCS F4U-1D" Name="Control.Arrestor Hook.changed" />
-      <Action Target="Visual;Monitor 2.R2 Panel.Oxy_Hook Panel button.Three Way Toggle Switch;Helios.Base.ThreeWayToggleSwitch;Three Way Toggle Switch" Name="set.position" />
+      <Action Target="Visual;Monitor 2.R2 Panel.Oxy_Hook Panel button.hook lever;Helios.Base.ThreeWayToggleSwitch;hook lever" Name="set.position" />
       <TriggerValue />
     </Binding>
     <Binding BypassCascadingTriggers="True">
@@ -8563,6 +8737,31 @@ else return(true) end</LuaScript>
     <Binding BypassCascadingTriggers="True">
       <Trigger Source="Interface;;Helios.DCSInterfaceFile;DCS F4U-1D" Name="Radio.C-38 Receiver C On/Off.changed" />
       <Action Target="Visual;Monitor 2.Radio Panel.c38 rec c sw;Helios.Base.ToggleSwitch;c38 rec c sw" Name="set.position" />
+      <TriggerValue />
+    </Binding>
+    <Binding BypassCascadingTriggers="True">
+      <Trigger Source="Interface;;Helios.DCSInterfaceFile;DCS F4U-1D" Name="Instruments.Oxygen Pressure.changed" />
+      <Action Target="Visual;Monitor 2.R2 Panel.Oxy_Hook Panel button.Pressure gauge;Helios.Base.CustomGauge;Pressure gauge" Name="set.value" />
+      <TriggerValue />
+    </Binding>
+    <Binding BypassCascadingTriggers="True">
+      <Trigger Source="Interface;;Helios.DCSInterfaceFile;DCS F4U-1D" Name="Instruments.Oxygen Flow.changed" />
+      <Action Target="Visual;Monitor 2.R2 Panel.Oxy_Hook Panel button.flowgauge top;Helios.Base.CustomTape;flowgauge top" Name="set.Tape Vertical Offset" />
+      <TriggerValue />
+    </Binding>
+    <Binding BypassCascadingTriggers="True">
+      <Trigger Source="Interface;;Helios.DCSInterfaceFile;DCS F4U-1D" Name="Instruments.Oxygen Flow.changed" />
+      <Action Target="Visual;Monitor 2.R2 Panel.Oxy_Hook Panel button.flowgauge bottom;Helios.Base.CustomTape;flowgauge bottom" Name="set.Tape Vertical Offset" />
+      <TriggerValue />
+    </Binding>
+    <Binding BypassCascadingTriggers="True">
+      <Trigger Source="Interface;;Helios.DCSInterfaceFile;DCS F4U-1D" Name="Oxygen.O2 cylinder valve.changed" />
+      <Action Target="Visual;Monitor 2.R2 Panel.Oxy_Hook Panel button.Potentiometer;Helios.Base.Potentiometer;Potentiometer" Name="set.value" />
+      <TriggerValue />
+    </Binding>
+    <Binding BypassCascadingTriggers="True">
+      <Trigger Source="Interface;;Helios.DCSInterfaceFile;DCS F4U-1D" Name="Oxygen.O2 emergency bypass valve.changed" />
+      <Action Target="Visual;Monitor 2.R2 Panel.Oxy_Hook Panel button.Potentiometer 1;Helios.Base.Potentiometer;Potentiometer 1" Name="set.value" />
       <TriggerValue />
     </Binding>
     <Binding BypassCascadingTriggers="True">
@@ -9411,8 +9610,18 @@ else return(true) end</LuaScript>
       <TriggerValue />
     </Binding>
     <Binding BypassCascadingTriggers="True">
-      <Trigger Source="Visual;Monitor 2.R2 Panel.Oxy_Hook Panel button.Three Way Toggle Switch;Helios.Base.ThreeWayToggleSwitch;Three Way Toggle Switch" Name="position.changed" />
+      <Trigger Source="Visual;Monitor 2.R2 Panel.Oxy_Hook Panel button.hook lever;Helios.Base.ThreeWayToggleSwitch;hook lever" Name="position.changed" />
       <Action Target="Interface;;Helios.DCSInterfaceFile;DCS F4U-1D" Name="Control.set.Arrestor Hook" />
+      <TriggerValue />
+    </Binding>
+    <Binding BypassCascadingTriggers="True">
+      <Trigger Source="Visual;Monitor 2.R2 Panel.Oxy_Hook Panel button.Potentiometer;Helios.Base.Potentiometer;Potentiometer" Name="value.changed" />
+      <Action Target="Interface;;Helios.DCSInterfaceFile;DCS F4U-1D" Name="Oxygen.set.O2 cylinder valve" />
+      <TriggerValue />
+    </Binding>
+    <Binding BypassCascadingTriggers="True">
+      <Trigger Source="Visual;Monitor 2.R2 Panel.Oxy_Hook Panel button.Potentiometer 1;Helios.Base.Potentiometer;Potentiometer 1" Name="value.changed" />
+      <Action Target="Interface;;Helios.DCSInterfaceFile;DCS F4U-1D" Name="Oxygen.set.O2 emergency bypass valve" />
       <TriggerValue />
     </Binding>
     <Binding BypassCascadingTriggers="True">

@@ -3751,6 +3751,52 @@
       }
     },
     {
+      "heliosType": "DCS.Common.Axis",
+      "device": "Oxygen",
+      "name": "O2 cylinder valve",
+      "description": "Position of this Knob",
+      "exports": [
+        {
+          "format": "%0.3f",
+          "isExportedEveryFrame": false,
+          "id": "177"
+        }
+      ],
+      "loop": false,
+      "argumentValue": "0.025",
+      "argumentMin": "0.0",
+      "argumentMax": "1.0",
+      "actions": {
+        "set": {
+          "deviceId": "6",
+          "actionId": "3403"
+        }
+      }
+    },
+    {
+      "heliosType": "DCS.Common.Axis",
+      "device": "Oxygen",
+      "name": "O2 emergency bypass valve",
+      "description": "Position of this knob",
+      "exports": [
+        {
+          "format": "%0.3f",
+          "isExportedEveryFrame": false,
+          "id": "277"
+        }
+      ],
+      "loop": false,
+      "argumentValue": "0.025",
+      "argumentMin": "0.0",
+      "argumentMax": "1.0",
+      "actions": {
+        "set": {
+          "deviceId": "6",
+          "actionId": "3404"
+        }
+      }
+    },
+    {
       "heliosType": "DCS.Common.RotaryEncoder",
       "device": "Pitot",
       "name": "Altimeter Pressure Set",
@@ -3834,9 +3880,9 @@
       "description": "Current position of this switch.",
       "exports": [
         {
-          "format": "%0.1f",
-          "id": "88",
-          "isExportedEveryFrame": false
+          "format": "%0.3f",
+          "isExportedEveryFrame": false,
+          "id": "88"
         }
       ],
       "deviceId": "8",
@@ -3844,22 +3890,22 @@
         {
           "argumentValue": "0.0",
           "name": "CH 1",
-          "actionId": "3609"
+          "actionId": "3626"
         },
         {
           "argumentValue": "0.33",
           "name": "CH 2",
-          "actionId": "3609"
+          "actionId": "3626"
         },
         {
           "argumentValue": "0.66",
           "name": "CH 3",
-          "actionId": "3609"
+          "actionId": "3626"
         },
         {
           "argumentValue": "1.0",
           "name": "CH 4",
-          "actionId": "3609"
+          "actionId": "3626"
         }
       ]
     },
@@ -3870,9 +3916,9 @@
       "description": "Current position of this switch.",
       "exports": [
         {
-          "format": "%0.1f",
-          "id": "95",
-          "isExportedEveryFrame": false
+          "format": "%0.3f",
+          "isExportedEveryFrame": false,
+          "id": "95"
         }
       ],
       "deviceId": "8",
@@ -3880,22 +3926,22 @@
         {
           "argumentValue": "0.0",
           "name": "CH A",
-          "actionId": "3612"
+          "actionId": "3609"
         },
         {
           "argumentValue": "0.33",
           "name": "CH B",
-          "actionId": "3612"
+          "actionId": "3609"
         },
         {
           "argumentValue": "0.66",
           "name": "CH C",
-          "actionId": "3612"
+          "actionId": "3609"
         },
         {
-          "argumentValue": "1.0",
+          "argumentValue": "0.99",
           "name": "CH D",
-          "actionId": "3612"
+          "actionId": "3609"
         }
       ]
     },

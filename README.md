@@ -41,21 +41,23 @@ This profile was designed and created by MadKreator37. All parts were cut and mo
 
 6. Fix C-38C on/off switch.
 
+1.0.5
+1. Interface adjustments for radio switches.
+2. Added Oxygen gauges and controls.
+
 ### Known Bugs and Issues
  
 
 
-1: No IFF panel(yet)-- not implemented in module
+1: No IFF panel-- not implemented in module
 
-2: No Oxygen controls or gauges-- not implemented in module yet
+2: Recognition light keying button does not function-- no definitions in cockpit files
 
-3: Recognition light keying button does not function-- no definitions in cockpit files
+3: Rocket Box Pylon indicator- WIP- no definitions in cockpit files, but should cycle following hotas rocket release command
 
-4: Rocket Box Pylon indicator- WIP- no definitions in cockpit files, but should cycle following hotas rocket release command
+4: Clock adjust knob does not have day/night knob press state.
 
-5: Clock adjust knob does not have day/night knob press state.
-
-6: Accelerometer Min Value needle does not function-- not implemented in module
+5: Accelerometer Min Value needle does not function-- not implemented in module
 
 
 
